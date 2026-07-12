@@ -1,7 +1,5 @@
 # AssetFlow - Enterprise Asset & Resource Management System
 
-![AssetFlow](https://via.placeholder.com/1200x400?text=AssetFlow+-+Asset+%26+Resource+Management)
-
 **AssetFlow** is a comprehensive, role-based Enterprise Asset and Resource Management System developed for the Odoo Hackathon 2026. It provides a robust platform for tracking, allocating, and maintaining organizational assets and resources across various departments, with tailored experiences for Administrators, Department Heads, Employees, and Auditors.
 
 ## 🌟 Key Features
