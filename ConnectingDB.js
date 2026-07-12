@@ -1,4 +1,25 @@
+// SCHEMA:-
 
+// Categories:-
+// CategoryID,  category
+
+// Departments:- 
+// DepartmentID, Department
+
+// Employees:- 
+// EmployeeID, Name, Department, Role, Email
+
+// Assets:- 
+// AssetID, AssetName, Category, Department, Status, Condition, Location, PuchaseDate, WarrantyExpiry, CurrentHolder, HealthScore
+
+// allocation:-
+// AllocationID, AssetID, EmployeeID, AllocatedDate, ExpectedReturn, Status
+
+// bookings:-
+// BookingID, Resource, Department, BookedBy, Date, Slot
+
+// maintaince:-
+// RequestID, AssetID, Issue, Priority, Status
 
 require('dotenv').config();
 const mysql = require('mysql2');
